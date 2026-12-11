@@ -133,7 +133,7 @@ src="https://www.facebook.com/tr?id=1181995277613383&ev=PageView&noscript=1"
   .carousel-wrap:hover .carousel,.carousel-wrap:focus-within .carousel,.carousel-wrap:active .carousel{animation-play-state:paused}
   @keyframes carousel-infinito{to{transform:translateX(calc(-50% - .7rem))}}
   .result-card{
-    flex:0 0 min(280px,72vw);margin:0;aspect-ratio:560/996;
+    flex:0 0 min(280px,72vw);width:min(280px,72vw);margin:0;aspect-ratio:560/996;
     background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);
     overflow:hidden;box-shadow:var(--shadow);
   }
@@ -274,7 +274,7 @@ src="https://www.facebook.com/tr?id=1181995277613383&ev=PageView&noscript=1"
     h2{font-size:1.52rem;line-height:1.22}
     .section-sub{margin-bottom:1.6rem;font-size:1rem}
     .section-cta{margin-top:1.4rem}
-    .result-card{flex-basis:min(248px,68vw);border-radius:16px}
+    .result-card{flex-basis:min(248px,68vw);width:min(248px,68vw);border-radius:16px}
     .carousel{animation-duration:30s}
     .card-grid{gap:1.2rem}
     .card-body{padding:1.1rem 1.1rem 1.25rem}
@@ -608,7 +608,7 @@ src="https://www.facebook.com/tr?id=1181995277613383&ev=PageView&noscript=1"
     for (var i = 0; i < results.length; i++){
       var hidden = copy === 1 ? ' aria-hidden="true"' : "";
       var alt = copy === 1 ? "" : results[i][1];
-      cards += '<figure class="result-card"' + hidden + '><img src="' + results[i][0] + '" alt="' + alt + '" width="400" height="711" loading="lazy" decoding="async" /></figure>';
+      cards += '<figure class="result-card"' + hidden + '><img src="' + results[i][0] + '" alt="' + alt + '" width="400" height="711" loading="eager" decoding="async" /></figure>';
     }
   }
   carousel.innerHTML = cards;
